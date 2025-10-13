@@ -9,7 +9,7 @@ This isn’t just notes — it’s my growth timeline, code archive, and story o
 
 **Platform:** Programming Hero  
 **Stack:** MERN (MongoDB, Express.js, React, Node.js)  
-**Start:** 2024  
+**Start:** July 2025 
 **Current Module:** 47 — *CareerHub with Router*  
 **Goal:** To master the MERN stack and build scalable real-world projects 🌐
 
@@ -94,8 +94,8 @@ Through this wiki, I want to build a habit of **teaching through documentation**
 | ⚙️ JavaScript | Core JS & ES6 | 16–23 | ✅ Completed |
 | 🧩 DOM & API | JSON, Fetch, Async | 24–36 | ✅ Completed |
 | ⚛️ React Basics | Components, Props, Hooks | 37–43 | ✅ Completed |
-| 🗺️ Routing | React Router | 44–47 | 🔥 Current |
-| 🔐 Firebase | Auth, Private Route | 49–53 | ⏳ Coming Soon |
+| 🗺️ Routing | React Router | 44–47 |  ✅ Completed |
+| 🔐 Firebase | Auth, Private Route | 49–53 | 🔥 Current |
 | 🌍 Backend | Node.js, Express, MongoDB | 54–63 | ⏳ Pending |
 | 🧱 Final Project | Full MERN Project | 64–72 | ⏳ Pending |
 | ⚡ Next.js | Advanced Framework | 73–75 | ⏳ Pending |
@@ -106,7 +106,7 @@ Through this wiki, I want to build a habit of **teaching through documentation**
 ## 🧑‍💻 My Motto
 
 > “Don’t chase perfection. Chase consistency — that’s how developers are made.”  
-> — Taoshifflex 💫
+> — Taoshiflex 💫
 
 ---
 
