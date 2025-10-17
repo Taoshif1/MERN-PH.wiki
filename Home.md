@@ -1,16 +1,15 @@
 # 🌍 Taoshiflex MERN Stack Journey Wiki
 
-Welcome to my **MERN-PH Wiki** — where I document my entire learning journey through the **Programming Hero MERN Stack Course**.  
-This isn’t just notes — it’s my growth timeline, code archive, and story of becoming a full-stack developer 🚀
+Welcome to my **MERN-PH Wiki** — where I document my entire learning journey through the **Programming Hero MERN Stack Course**. This isn’t just notes — it’s my **OWN growth timeline, code archive and story of becoming a full-stack developer** 🚀
 
 ---
 
 ## 🧭 Course Overview
 
-**Platform:** Programming Hero  
-**Stack:** MERN (MongoDB, Express.js, React, Node.js)  
-**Start:** July 2025 
-**Current Module:** 47 — *CareerHub with Router*  
+**Platform:** Programming Hero
+**Stack:** MERN (MongoDB, Express.js, React, Node.js)
+**Start:** July 2025
+**Current Module:** 50 — *Starting Full Authentication*
 **Goal:** To master the MERN stack and build scalable real-world projects 🌐
 
 ---
@@ -51,14 +50,19 @@ This isn’t just notes — it’s my growth timeline, code archive, and story o
 - Built **CareerHub**, learning real-world routing patterns.
 - Improved project architecture and modular design.
 
+### 🔐 Firebase Authentication (Modules 48–49)
+- **Completed Private Route Auth Project (Module 49).**
+- Mastered setting up **Firebase** and the **authentication flow**.
+- Successfully implemented **React Context** for global state management.
+- Built a reusable **`<PrivateRoute>`** component for route protection.
+
 ---
 
-## 🔐 Next Stage: Firebase Authentication (Modules 49–53)
-*(Currently Learning)*  
-- Setting up Firebase and understanding authentication flow.
-- Implementing **email/password**, **Google sign-in**, and **private routes**.
-- Building **Dragon News** layout with full Firebase Auth integration.  
-- Preparing for authentication-based projects and JWT understanding.
+## 🔒 Next Stage: Full Authentication Projects (Modules 50–53)
+*(Currently Learning)*
+- Applying authentication to larger projects like **Dragon News**.
+- Advanced authentication features (e.g., handling user profile updates).
+- Preparing for database integration.
 
 ---
 
@@ -67,21 +71,6 @@ This isn’t just notes — it’s my growth timeline, code archive, and story o
 - **JWT, Role-based Auth, Axios Interceptors**
 - **Final Full-Stack Projects**
 - **Next.js, Server-Side Rendering, and Deployment**
-
----
-
-## 🧩 My Wiki Goals
-✅ Document every phase of my MERN journey.  
-✅ Store code snippets, errors & solutions I face.  
-✅ Share notes on concepts like APIs, Auth, MongoDB, and React.  
-✅ Create a personal dev log that grows as I grow.  
-
----
-
-## 🧠 Future Vision
-> “Learn deeply. Build boldly. Teach freely.”
-
-Through this wiki, I want to build a habit of **teaching through documentation** — because knowledge compounds when you share it.
 
 ---
 
@@ -94,8 +83,9 @@ Through this wiki, I want to build a habit of **teaching through documentation**
 | ⚙️ JavaScript | Core JS & ES6 | 16–23 | ✅ Completed |
 | 🧩 DOM & API | JSON, Fetch, Async | 24–36 | ✅ Completed |
 | ⚛️ React Basics | Components, Props, Hooks | 37–43 | ✅ Completed |
-| 🗺️ Routing | React Router | 44–47 |  ✅ Completed |
-| 🔐 Firebase | Auth, Private Route | 49–53 | 🔥 Current |
+| 🗺️ Routing | React Router | 44–47 | ✅ Completed |
+| 🔐 Firebase | Auth, Private Route | **48–49** | ✅ **Completed!** |
+| 🔥 **Authentication** | **Full Auth Implementation** | **50–53** | 🔥 **Current** |
 | 🌍 Backend | Node.js, Express, MongoDB | 54–63 | ⏳ Pending |
 | 🧱 Final Project | Full MERN Project | 64–72 | ⏳ Pending |
 | ⚡ Next.js | Advanced Framework | 73–75 | ⏳ Pending |
@@ -105,11 +95,11 @@ Through this wiki, I want to build a habit of **teaching through documentation**
 
 ## 🧑‍💻 My Motto
 
-> “Don’t chase perfection. Chase consistency — that’s how developers are made.”  
+> “Don’t chase perfection. Chase consistency — that’s how developers are made.”
 > — Taoshiflex 💫
 
 ---
 
-📖 **Last Updated:** October 2025  
-🔥 **Currently Learning:** Firebase Authentication  
+📖 **Last Updated:** 17 October 2025
+🔥 **Currently Learning:** Full Firebase Authentication Projects
 🌱 **Next Goal:** Master backend with Node & Express
