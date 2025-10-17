@@ -47,7 +47,10 @@ This page documents the architecture and core concepts behind implementing **Aut
 ## 🔐 Protected Routes
 
 | Route        | Access Type | Description                       |
-| ------------ | ----------- | --------------------------------- |                   |
+| ------------ | ----------- | --------------------------------- |
+| `/`          | Public      | Homepage                          |
+| `/login`     | Public      | Login Page                        |
+| `/register`  | Public      | Register Page                     |
 | `/orders`    | Private     | View orders (Login Required)      |
 | `/profile`   | Private     | Update user profile               |
 | `/dashboard` | Private     | Dashboard access for logged users |
