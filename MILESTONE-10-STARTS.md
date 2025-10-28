@@ -1,4 +1,4 @@
-# 📚 Welcome to the MERN-PH Wiki (MILESTONE10)!
+# 📚 Welcome to the MERN-PH Wiki (MILESTONE10/MODULE53)!
 
 This wiki documents my progress through the **Programming Hero Full Stack Web Development course**.
 
