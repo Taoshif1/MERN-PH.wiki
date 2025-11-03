@@ -22,7 +22,7 @@ A modern, full-stack marketplace platform where users can sell, resell & shop fr
 
 ## 💰 Bidding System
 
--Place Bids - Make offers on products you're interested in
+- Place Bids - Make offers on products you're interested in
 - My Bids - Track all your active bids
 - Bid Management - Remove bids with confirmation dialogs
 - Real-time Updates - Automatic bid list updates
@@ -377,9 +377,9 @@ npm run build
 - [ ] Pagination and infinite scroll
 
 ## Site SS
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
-![alt text](image-4.png)
-![alt text](image-5.png)
+<img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/fad8d0de-35eb-433b-890a-c950b5513de7" />
+<img width="1919" height="900" alt="image" src="https://github.com/user-attachments/assets/7cc74300-0180-4a4e-b798-5130d763f759" />
+<img width="1919" height="906" alt="image" src="https://github.com/user-attachments/assets/0ce12964-137f-4471-ad30-024a590080d0" />
+<img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/c3a3efef-3b46-4245-b745-1097fea7eed9" />
+<img width="1395" height="887" alt="image" src="https://github.com/user-attachments/assets/b441faf8-7909-4b4f-8c11-b0282e7e3e4b" />
+<img width="1406" height="906" alt="image" src="https://github.com/user-attachments/assets/a7b78fd5-e0ed-4621-a101-6da4ebb7eb3c" />
